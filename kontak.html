@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak &amp; Pelaporan | Website Satgas PPKPT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-logo">
+      <img src="images/logo ppks.jpg" alt="Logo Satgas PPKPT" class="logo-img">
+      <div class="logo-text">
+        <h1 class="logo">Satgas PPKPT</h1>
+        <p class="logo-sub">Politeknik Negeri Cilacap</p>
+      </div>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="tombol-tema" type="button">Mode Gelap</button>
+  </header>
+
+  <!-- Konten Utama -->
+  <main>
+    <h2>Kontak &amp; Formulir Pengisian Laporan</h2>
+    <p class="subjudul-halaman">Kami siap mendengarkan, mendampingi, dan menindaklanjuti setiap aduan maupun konsultasi secara aman dan rahasia.</p>
+
+    <div class="kontak-wrapper">
+      <!-- Informasi Kontak & Lokasi -->
+      <section class="kontak-info">
+        <h3>Informasi Kontak</h3>
+        <p>Silakan hubungi kami melalui saluran resmi atau datang langsung ke ruang sekretariat:</p>
+
+        <div class="info-item">
+          <b>Lokasi Sekretariat:</b>
+          <p>Gedung Kuliah Bersama R.PPKS lt.1, Politeknik Negeri Cilacap<br>Jl. Dr. Soetomo No. 1, Sidakaya, Cilacap, Jawa Tengah</p>
+        </div>
+
+        <div class="info-item">
+          <b>WhatsApp:</b>
+          <p>+62 812-3456-7890 (Siaga Kasus Darurat)</p>
+        </div>
+
+        <div class="info-item">
+          <b>Email Resmi:</b>
+          <p>satgas.ppkpt@pnc.ac.id</p>
+        </div>
+
+        <div class="info-item">
+          <b>Jam Pelayanan:</b>
+          <p>Senin – Jumat : 08.00 – 16.00 WIB</p>
+        </div>
+
+        <div class="info-catatan">
+          <p><b>Jaminan Kerahasiaan:</b> Seluruh data identitas pelapor, korban, maupun saksi dilindungi penuh sesuai kode etik dan ketentuan perundang-undangan.</p>
+        </div>
+      </section>
+
+      <!-- Form Pengisian Laporan -->
+      <section class="kontak-form-area" id="form-laporan">
+        <h3>Formulir Pengisian Laporan</h3>
+        <p class="form-pengantar">Isi data kejadian di bawah ini. Anda dapat menggunakan inisial apabila ingin menjaga anonimitas pada tahap awal.</p>
+
+        <form id="formKontak" novalidate>
+          <div class="form-baris">
+            <div class="form-group">
+              <label for="nama">Nama / Inisial Pelapor *</label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Rina / Inisial A" required>
+            </div>
+            <div class="form-group">
+              <label for="peran">Status Pelapor *</label>
+              <select id="peran" name="peran" required>
+                <option value="">-- Pilih Status --</option>
+                <option value="Mahasiswa">Mahasiswa</option>
+                <option value="Dosen">Dosen</option>
+                <option value="Tenaga Kependidikan">Tenaga Kependidikan</option>
+                <option value="Saksi / Pihak Lain">Saksi / Pihak Lain</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-baris">
+            <div class="form-group">
+              <label for="email">Email Aktif *</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="telepon">No. WhatsApp / Telepon *</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required>
+            </div>
+          </div>
+
+          <div class="form-baris">
+            <div class="form-group">
+              <label for="jenisKekerasan">Kategori Laporan *</label>
+              <select id="jenisKekerasan" name="jenisKekerasan" required>
+                <option value="">-- Pilih Kategori --</option>
+                <option value="Kekerasan Seksual">Kekerasan Seksual</option>
+                <option value="Perundungan (Bullying)">Perundungan (Bullying)</option>
+                <option value="Kekerasan Fisik">Kekerasan Fisik</option>
+                <option value="Kekerasan Psikis / Verbal">Kekerasan Psikis / Verbal</option>
+                <option value="Intoleransi / Diskriminasi">Intoleransi / Diskriminasi</option>
+                <option value="Konsultasi / Lainnya">Konsultasi / Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tanggalKejadian">Perkiraan Tanggal Kejadian</label>
+              <input type="date" id="tanggalKejadian" name="tanggalKejadian">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="lokasiKejadian">Lokasi Kejadian</label>
+            <input type="text" id="lokasiKejadian" name="lokasiKejadian" placeholder="Contoh: Gedung Kuliah / Lingkungan Kampus / Media Daring">
+          </div>
+
+          <div class="form-group">
+            <label for="pesan">Kronologi / Uraian Kejadian *</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Ceritakan kronologi singkat kejadian atau bantuan yang Anda butuhkan..." required></textarea>
+          </div>
+
+          <label class="form-checkbox">
+            <input type="checkbox" id="persetujuan" required>
+            <span>Saya menyatakan informasi yang disampaikan benar adanya dan bersedia dihubungi oleh tim Satgas PPKPT PNC secara rahasia.</span>
+          </label>
+
+          <button type="submit" class="btn-kirim">Kirim Laporan</button>
+        </form>
+
+        <div id="statusLaporan" class="status-laporan" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Satgas PPKPT Politeknik Negeri Cilacap</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

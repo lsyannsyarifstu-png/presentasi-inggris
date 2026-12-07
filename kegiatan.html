@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kegiatan | Website Satgas PPKPT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-logo">
+      <img src="images/logo ppks.jpg" alt="Logo Satgas PPKPT" class="logo-img">
+      <div class="logo-text">
+        <h1 class="logo">Satgas PPKPT</h1>
+        <p class="logo-sub">Politeknik Negeri Cilacap</p>
+      </div>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kegiatan.html" class="aktif">Kegiatan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+    <button id="tombol-tema" type="button">Mode Gelap</button>
+  </header>
+
+  <!-- Konten Utama -->
+  <main>
+    <h2>Kegiatan Satgas PPKPT</h2>
+    <p class="subjudul-halaman">Informasi seputar sosialisasi, pelatihan, dan kampanye pencegahan kekerasan di lingkungan kampus Politeknik Negeri Cilacap.</p>
+
+    <!-- Pencarian & Filter -->
+    <div class="filter-kegiatan">
+      <input type="text" id="cariKegiatan" placeholder="Cari nama kegiatan...">
+      <select id="kategoriKegiatan">
+        <option value="semua">Semua Kategori</option>
+        <option value="sosialisasi">Sosialisasi</option>
+        <option value="pelatihan">Pelatihan</option>
+        <option value="diskusi">Diskusi</option>
+      </select>
+    </div>
+
+    <!-- Grid Kartu Kegiatan dibuat oleh JavaScript -->
+    <div class="grid-kegiatan" id="daftarKegiatan"></div>
+
+    <p id="pesanKosong" class="pesan-kosong" hidden>Kegiatan tidak ditemukan.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Politeknik Negeri Cilacap</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
